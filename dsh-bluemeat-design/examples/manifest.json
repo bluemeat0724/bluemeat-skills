@@ -1,0 +1,69 @@
+{
+  "$comment": "官方示例。由插件里的 skill 生成，内容与尺寸已核对；文件都在 examples/ 下。",
+  "examples": [
+    {
+      "id": "ppt-magazine",
+      "skill": "bluemeat-ppt",
+      "title": "统一设计系统 · 杂志风 PPT",
+      "summary": "墨水经典主题，6 页，WebGL 流体背景与演讲者视图。",
+      "kind": "html",
+      "entry": "ppt-magazine/index.html",
+      "thumb": "thumbs/ppt-magazine.jpg"
+    },
+    {
+      "id": "ppt-swiss",
+      "skill": "bluemeat-ppt",
+      "title": "统一设计系统 · 瑞士风 PPT",
+      "summary": "克莱因蓝主题，6 页，ASCII 呼吸场与网格背景。",
+      "kind": "html",
+      "entry": "ppt-swiss/index.html",
+      "thumb": "thumbs/ppt-swiss.jpg"
+    },
+    {
+      "id": "card-editorial",
+      "skill": "bluemeat-cards",
+      "title": "统一设计系统 · 杂志风卡片",
+      "summary": "森林墨主题的小红书 3:4 组图，四张。",
+      "kind": "image",
+      "entry": "card-editorial/xhs-01.webp",
+      "files": [
+        "card-editorial/xhs-01.webp",
+        "card-editorial/xhs-02.webp",
+        "card-editorial/xhs-03.webp",
+        "card-editorial/xhs-04.webp"
+      ]
+    },
+    {
+      "id": "card-swiss",
+      "skill": "bluemeat-cards",
+      "title": "统一设计系统 · 瑞士风卡片",
+      "summary": "克莱因蓝主题的小红书 3:4 组图，四张。",
+      "kind": "image",
+      "entry": "card-swiss/xhs-01.webp",
+      "files": [
+        "card-swiss/xhs-01.webp",
+        "card-swiss/xhs-02.webp",
+        "card-swiss/xhs-03.webp",
+        "card-swiss/xhs-04.webp"
+      ]
+    },
+    {
+      "id": "page-magazine",
+      "skill": "bluemeat-page",
+      "title": "一套设计系统，三种出口 · 杂志风网页",
+      "summary": "墨水经典主题，单页精排，含引用、流程和清单。",
+      "kind": "html",
+      "entry": "page-magazine/index.html",
+      "thumb": "thumbs/page-magazine.jpg"
+    },
+    {
+      "id": "page-swiss",
+      "skill": "bluemeat-page",
+      "title": "一套设计系统，三种出口 · 瑞士风网页",
+      "summary": "克莱因蓝主题，单页精排，含英雄图和清单。",
+      "kind": "html",
+      "entry": "page-swiss/index.html",
+      "thumb": "thumbs/page-swiss.jpg"
+    }
+  ]
+}

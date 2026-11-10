@@ -1,0 +1,28 @@
+# NOTICE
+
+本插件是 [dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) 的修改版 fork。原项目与随包 skill 的作者为 歸藏（op7418）。
+
+## 上游来源
+
+| 项目 | 仓库 | 落地 commit | 许可 |
+|---|---|---|---|
+| dsh-guizang-design | https://github.com/op7418/dsh-guizang-design | `d16cea6` | AGPL-3.0-only |
+| guizang-ppt-skill | https://github.com/op7418/guizang-ppt-skill | `93d21bf4a73a851907a6eb00acbf30618236667a` | AGPL-3.0 |
+| guizang-social-card-skill | https://github.com/op7418/guizang-social-card-skill | `64d02d435fb092d3b403455a875e842fc8f29b8b` | AGPL-3.0 |
+| guizang-page-skill | https://github.com/op7418/guizang-pages-skill | `bb39103c94c286ea8e729daf40e5ed9348ac608e` | AGPL-3.0 |
+| humanizer-zh | https://github.com/op7418/Humanizer-zh | `f4518a8eab97b8bfebc66a89d34320a89bef6930` | MIT，Copyright (c) 2026 歸藏 |
+
+## 本 fork 的修改
+
+- 插件名、skill 名、工具名、路由、数据目录、CSS 类名与变量前缀全部改名。
+- 所有 skill 改为仅用户手动调用（`disable-model-invocation: true`）。
+- 删除界面与 skill 正文里的上游品牌、来源识别和赞助商说明。
+- 删除上游官方样张、英文 README、截图和商业授权说明，重写插件页面与工作流文案。
+- 用 BlueMeat 品牌重做 6 份官方样张，不复制上游样张。
+
+## 许可
+
+- 本插件整体沿用 AGPL-3.0-only，全文见 [LICENSE](LICENSE)。
+- `humanizer-zh` 的 MIT 许可与版权行保留在 [skills/humanizer-zh/LICENSE](skills/humanizer-zh/LICENSE)。
+- 3 个设计 skill 的 AGPL-3.0 许可文本保留在各自目录的 `LICENSE`。
+- 上游另提供的商业授权不随本 fork 转授；商业使用请遵循 AGPL-3.0 或联系原作者。

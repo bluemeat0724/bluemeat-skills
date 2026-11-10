@@ -1,0 +1,69 @@
+{
+  "name": "dsh-bluemeat-design",
+  "version": "0.1.0",
+  "description": "BlueMeat 设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味、语气档案五个 skill，一套设计系统；作品库收着做过的作品，一键做同风格的下一份。所有 skill 仅允许用户手动调用。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.png",
+  "files": [
+    "lib",
+    "scripts",
+    "skills",
+    "gallery",
+    "examples",
+    "cordis.patch.yml",
+    "icon.png",
+    "own-skills",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "skills",
+    "ppt",
+    "design-system",
+    "typography",
+    "bluemeat"
+  ],
+  "author": "bluemeat0724",
+  "homepage": "https://github.com/bluemeat0724/bluemeat-skills/tree/main/dsh-bluemeat-design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bluemeat0724/bluemeat-skills.git",
+    "directory": "dsh-bluemeat-design"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "dependencies": {
+    "playwright": "1.63.0",
+    "puppeteer-core": "^24.0.0",
+    "subset-font": "^2.9.0"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "AGPL-3.0-only"
+}

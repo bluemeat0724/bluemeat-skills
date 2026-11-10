@@ -1,6 +1,6 @@
 # bluemeat-skills
 
-个人维护的 skill 与 Pony 全局指令集合，侧重手动触发，减少常驻上下文。
+个人维护的 skill、DeepSeek Harness 插件与 Pony 全局指令集合，侧重手动触发，减少常驻上下文。
 
 ## 安装
 
@@ -31,6 +31,17 @@ npx skills add bluemeat0724/bluemeat-skills/skills-project-level/langchain-dev-g
 脚本完整下载成功后才执行。安装时先下载并检查 `AGENTS.md` 非空，再备份旧文件到各自目录的 `AGENTS.md.bak.XXXXXX`，最后逐个原子替换；下载失败不修改原文件。目标为符号链接或非普通文件时停止安装。
 
 本地自检：`python3 agents_md/test_install.py`。
+
+## DSH 插件 · `dsh-bluemeat-design/`
+
+把网页 PPT、图文卡片、网页排版、去 AI 味、语气档案五个 skill 和侧栏展示库打包成一个 DeepSeek Harness 插件。所有 skill 都带 `disable-model-invocation: true`，只能由用户在 `/` 菜单里主动调用。
+
+- 插件代码、skill 正文和官方样张都在 [`dsh-bluemeat-design/`](dsh-bluemeat-design/)。
+- 安装：在 dsh 插件页面添加本地插件，spec 填本目录的绝对路径，例如 `link:/Users/you/projects/bluemeat-skills/dsh-bluemeat-design`；或对自建 profile 运行 `dsh plugin --profile <profile> add link:<路径>`。
+- 作品库和语气档案：`$DSH_HOME/bluemeat-design/`。
+- 来源与许可见插件里的 [NOTICE](dsh-bluemeat-design/NOTICE)；上游是 [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design)，AGPL-3.0-only。
+
+这个目录不是 `npx skills add` 的 skill 目录，安装插件不会把这五个 skill 装进全局 skills。
 
 ## Skill 目录
 
