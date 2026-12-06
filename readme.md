@@ -51,9 +51,12 @@ npx skills add bluemeat0724/bluemeat-skills/skills-project-level/langchain-dev-g
 
 | Skill | 用途 |
 |---|---|
+| `apple-glass-ui` | 克制的 Apple 风玻璃质感设计语言：玻璃仅用于导航、composer、浮层等控制层，内容面保持稳定、高对比；改进/评审/重构 Web 界面的视觉层级与响应式布局时使用，复用现有技术栈，只动视觉不动行为 |
 | `architecture-evolution-review` | 从全代码库视角评估自然生长或 vibe-coded 项目的架构漂移，配套可失效的 Markdown 架构日志（`.architecture/optimization-log.md`）做增量复扫，避免每次重读未变代码；输出 `architecture-optimization-<project>-<YYYY-MM-DD-HHmm>.md`，含 Python 后端与 React 前端专项 reference |
+| `code-audit` | 以资深架构师视角对整个代码库做全面审计：性能、代码精简、架构与可读性、健壮性与资源安全、并发与类型安全、安全与依赖治理六维度，按收益/风险三级输出重构方案；只报告不改码，不改变任何对外行为契约 |
 | `grill-request` | 对需求/计划/任务做持续追问式访谈，沿设计树逐分支解耦依赖、逐项对齐决策；每个问题先给出推荐答案，可由代码/上下文确认的事实直接查证而非询问 |
 | `html-report` | 生成自包含的 HTML 报告/文档（单文件、免构建、随处可开），代替 Markdown 交付可视化、可交互、可分享的输出 |
+| `pony-plan` | Pony 人设全局规划指令：以「懒惰资深工程师」身份在规划阶段投入额外功夫，产出周全计划 |
 | `review-commit-push` | 完整审核仓库变更，按功能点组织提交，每完成一批即单独推送，并保留无关用户改动 |
 | `writing-great-skills` | Skill 编写的元参考：把可预测性作为根美德，定义上下文/认知负载、信息层级（in-skill step → in-skill reference → external reference）、leading word 等 vocabulary，及过早完成、冗余、no-op、否定等失败模式；写/审 skill 时随取随用 |
 
@@ -68,6 +71,7 @@ npx skills add bluemeat0724/bluemeat-skills/skills-project-level/langchain-dev-g
 | Skill | 用途 |
 |---|---|
 | `working/prototype` | 一次性原型代码，针对难以在纸上推理的逻辑/状态模型或 UI 形态做快速验证；分 `LOGIC.md`（终端交互式状态机）与 `UI.md`（同路由多风格切换）两条分支，使用完即弃并沉淀决策 |
+| `working/taste-skill` | Anti-slop 前端设计（skill 名 `design-taste-frontend`）：落地页、作品集与重设计场景推断合适的设计方向，输出非模板化界面；重设计先审计，交付前严格预检 |
 
 ## 手动触发配置
 
