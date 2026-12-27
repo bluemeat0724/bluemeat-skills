@@ -47,13 +47,14 @@ npx skills add bluemeat0724/bluemeat-skills/skills-project-level/langchain-dev-g
 
 ### 手动触发 · `skills/`
 
-以下 skills 均为 manual-only，需要用户主动调用。
+以下 skills 均为 manual-only，需要用户主动调用。手动触发由 `disable-model-invocation: true` 硬门控；Codex 等不支持该字段的 harness 会静默忽略它，因此各 skill 的 description 同时带 manual-only 措辞做软门控。
 
 | Skill | 用途 |
 |---|---|
 | `apple-glass-ui` | 克制的 Apple 风玻璃质感设计语言：玻璃仅用于导航、composer、浮层等控制层，内容面保持稳定、高对比；改进/评审/重构 Web 界面的视觉层级与响应式布局时使用，复用现有技术栈，只动视觉不动行为 |
 | `architecture-evolution-review` | 从全代码库视角评估自然生长或 vibe-coded 项目的架构漂移，配套可失效的 Markdown 架构日志（`.architecture/optimization-log.md`）做增量复扫，避免每次重读未变代码；输出 `architecture-optimization-<project>-<YYYY-MM-DD-HHmm>.md`，含 Python 后端与 React 前端专项 reference |
 | `code-audit` | 以资深架构师视角对整个代码库做全面审计：性能、代码精简、架构与可读性、健壮性与资源安全、并发与类型安全、安全与依赖治理六维度，按收益/风险三级输出重构方案；只报告不改码，不改变任何对外行为契约 |
+| `deep-code-review` | 高推理模型专用的深度代码审查：从功能正确性与架构设计合理性两维度审查 PR/Diff，靠静态推理与反例构造发现缺陷，严禁全量回归测试，仅允许按需单点验证或自写最小 PoC 用证伪；输出按 Blocker/Major/Minor/Design Note 分级的结构化报告 |
 | `grill-request` | 对需求/计划/任务做持续追问式访谈，沿设计树逐分支解耦依赖、逐项对齐决策；每个问题先给出推荐答案，可由代码/上下文确认的事实直接查证而非询问 |
 | `html-report` | 生成自包含的 HTML 报告/文档（单文件、免构建、随处可开），代替 Markdown 交付可视化、可交互、可分享的输出 |
 | `pony-plan` | Pony 人设全局规划指令：以「懒惰资深工程师」身份在规划阶段投入额外功夫，产出周全计划 |
