@@ -47,7 +47,7 @@ npx skills add bluemeat0724/bluemeat-skills/skills-project-level/langchain-dev-g
 
 ### 手动触发 · `skills/`
 
-以下 skills 均为 manual-only，需要用户主动调用。手动触发由 `disable-model-invocation: true` 硬门控；Codex 等不支持该字段的 harness 会静默忽略它，因此各 skill 的 description 同时带 manual-only 措辞做软门控。
+以下 skills 均为 manual-only，需要用户主动调用。手动触发由 `disable-model-invocation: true`（Pi 等）与 `agents/openai.yaml` 里的 `policy.allow_implicit_invocation: false`（Codex）双门控保证，模型不会隐式调用。
 
 | Skill | 用途 |
 |---|---|

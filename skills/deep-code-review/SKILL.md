@@ -1,6 +1,6 @@
 ---
 name: deep-code-review
-description: User-invoked only — do not invoke this skill automatically. Deep code quality and architecture review for high-reasoning models, covering Code Review, PR/Diff review, design soundness assessment, and hidden-logic-risk triage; run only when the user explicitly asks for it.
+description: Deep code quality and architecture review for high-reasoning models. Use when the user requests a Code Review, PR/Diff review, design soundness assessment, or hidden-logic-risk triage. User-invoked.
 disable-model-invocation: true
 ---
 
