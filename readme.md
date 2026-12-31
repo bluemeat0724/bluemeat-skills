@@ -58,6 +58,7 @@ npx skills add bluemeat0724/bluemeat-skills/skills-project-level/langchain-dev-g
 | `grill-request` | 对需求/计划/任务做持续追问式访谈，沿设计树逐分支解耦依赖、逐项对齐决策；每个问题先给出推荐答案，可由代码/上下文确认的事实直接查证而非询问 |
 | `html-report` | 生成自包含的 HTML 报告/文档（单文件、免构建、随处可开），代替 Markdown 交付可视化、可交互、可分享的输出 |
 | `pony-plan` | Pony 人设全局规划指令：以「懒惰资深工程师」身份在规划阶段投入额外功夫，产出周全计划 |
+| `install-project-skills` | 从 `impeccable` 和 `langchain-dev-guide` 中选择，确认后安装所选项到当前项目的 `.agents/skills/` |
 | `review-commit-push` | 完整审核仓库变更，按功能点组织提交，每完成一批即单独推送，并保留无关用户改动 |
 | `writing-great-skills` | Skill 编写的元参考：把可预测性作为根美德，定义上下文/认知负载、信息层级（in-skill step → in-skill reference → external reference）、leading word 等 vocabulary，及过早完成、冗余、no-op、否定等失败模式；写/审 skill 时随取随用 |
 
@@ -87,7 +88,7 @@ policy:
 
 ## 致谢
 
-- `langchain-dev-guide` 来自 [agentseek](https://github.com/ob-labs/agentseek)。
+- `langchain-dev-guide` 源自 [AgentSeek](https://github.com/ob-labs/agentseek/tree/main/skills/langchain-dev-guide)。本仓库维护精简入口，详细参考按需查阅。
 - `grill-request`、`prototype` 受 [mattpocock/skills](https://github.com/mattpocock/skills) 启发。
 - `taste-skill` 来自 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md)。
 
